@@ -1,0 +1,59 @@
+# Python
+
+**pycache**/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+
+venv/
+env/
+ENV/
+
+# Airflow
+
+logs/
+airflow.db
+airflow.cfg
+*.log
+
+# Local environment files
+
+.env
+.env.*
+!.env.example
+
+# Secrets / keys
+
+*.key
+*.pem
+
+# Docker overrides
+
+docker-compose.override.yml
+
+# Volumes / data (if accidentally created locally)
+
+postgres-data/
+data/
+
+# OS files
+
+.DS_Store
+Thumbs.db
+
+# IDEs
+
+.vscode/
+.idea/
+
+# Jupyter
+
+.ipynb_checkpoints/
+
+# Temporary / cache
+
+*.tmp
+*.swp
+*.swo
