@@ -160,8 +160,7 @@ docker compose down
 
 ```bash id="c8"
 docker compose down -v
-docker compose up airflow-init
-docker compose up -d
+
 ```
 
 ---
